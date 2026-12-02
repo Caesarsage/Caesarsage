@@ -19,6 +19,7 @@
 
 ## 👷 Recent Activity
 
+- [Caesarsage/presell-simulation](https://github.com/Caesarsage/presell-simulation)
 - [Adewale-foundation/adewale-conference-website](https://github.com/Adewale-foundation/adewale-conference-website) — The official website for the Adewale Students Conference (ASC), Ogun State&#39;s leading student innovation and STEM conference.
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) — Repo for SIG release
@@ -28,7 +29,6 @@
 - [kubernetes/website](https://github.com/kubernetes/website) — Kubernetes website and documentation repo: 
 - [Caesarsage/neetcode-submissions](https://github.com/Caesarsage/neetcode-submissions) — My NeetCode.io problem submissions
 - [Caesarsage/microcks-vscode](https://github.com/Caesarsage/microcks-vscode) — The Microcks VS Code Extension brings the Microcks API mocking and contract testing workflow into VS Code. 
-- [Caesarsage/microcks-contract-drift-demo](https://github.com/Caesarsage/microcks-contract-drift-demo) — Microcks contract tests on every pull request, annotated onto the OpenAPI file
 
 ## 🚀 Latest Releases I've Contributed To
 
@@ -40,7 +40,7 @@
 
 - [ How to Implement Zero-Trust Workload Identity in Kubernetes with SPIFFE, SPIRE, and Cilium ](https://www.freecodecamp.org/news/implement-zero-trust-workload-identity-in-kubernetes-with-spiffe-spire-and-cilium/) (4 months ago)
 - [ How to Encrypt Kubernetes Traffic with cert-manager, Let&#39;s Encrypt, and Internal TLS ](https://www.freecodecamp.org/news/how-to-encrypt-kubernetes-traffic/) (6 months ago)
-- [ How to Authenticate Users in Kubernetes: x509 Certificates, OIDC, and Cloud Identity ](https://www.freecodecamp.org/news/how-to-authenticate-users-in-kubernetes-x509-certificates-oidc-and-cloud-identity/) (7 months ago)
+- [ How to Authenticate Users in Kubernetes: x509 Certificates, OIDC, and Cloud Identity ](https://www.freecodecamp.org/news/how-to-authenticate-users-in-kubernetes-x509-certificates-oidc-and-cloud-identity/) (8 months ago)
 - On the **Microsoft Educator Blog**: [Deploy and Monitor Web Apps on Azure App Service](https://techcommunity.microsoft.com/blog/educatordeveloperblog/how-to-deploy-and-monitor-web-applications-on-azure-app-service/3960676) · [An Introductory Guide to Databricks](https://techcommunity.microsoft.com/blog/educatordeveloperblog/empowering-startups-the-introductory-guide-to-databricks-for-entrepreneurs-data-/3934092)
 - More on [freeCodeCamp](https://www.freecodecamp.org/news/author/CaesarSage/), [LogRocket](https://blog.logrocket.com/author/destinyerhabor/) and [Hashnode](https://caesarsage.hashnode.dev)
 
