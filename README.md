@@ -19,7 +19,8 @@
 
 ## 👷 Recent Activity
 
-- [Caesarsage/presell-simulation](https://github.com/Caesarsage/presell-simulation)
+- [Caesarsage/adewaleremo-site](https://github.com/Caesarsage/adewaleremo-site)
+- [Caesarsage/presell-simulation](https://github.com/Caesarsage/presell-simulation) — GBFood Nigeria x GBHub Africa Hackathon for route to market 
 - [Adewale-foundation/adewale-conference-website](https://github.com/Adewale-foundation/adewale-conference-website) — The official website for the Adewale Students Conference (ASC), Ogun State&#39;s leading student innovation and STEM conference.
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) — Repo for SIG release
@@ -28,7 +29,6 @@
 - [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
 - [kubernetes/website](https://github.com/kubernetes/website) — Kubernetes website and documentation repo: 
 - [Caesarsage/neetcode-submissions](https://github.com/Caesarsage/neetcode-submissions) — My NeetCode.io problem submissions
-- [Caesarsage/microcks-vscode](https://github.com/Caesarsage/microcks-vscode) — The Microcks VS Code Extension brings the Microcks API mocking and contract testing workflow into VS Code. 
 
 ## 🚀 Latest Releases I've Contributed To
 
