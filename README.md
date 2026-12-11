@@ -32,8 +32,8 @@
 
 ## 🚀 Latest Releases I've Contributed To
 
-- [kubernetes/release](https://github.com/kubernetes/release) — [v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1) (2 days ago)
-- [microcks/microcks](https://github.com/microcks/microcks) — [1.16.0](https://github.com/microcks/microcks/releases/tag/1.16.0) (3 weeks ago)
+- [kubernetes/release](https://github.com/kubernetes/release) — [v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1) (3 days ago)
+- [microcks/microcks](https://github.com/microcks/microcks) — [1.16.0](https://github.com/microcks/microcks/releases/tag/1.16.0) (4 weeks ago)
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — [1.0.3](https://github.com/microcks/microcks-cli/releases/tag/1.0.3) (3 months ago)
 
 ## ✍️ Latest Articles
