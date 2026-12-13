@@ -21,8 +21,8 @@
 
 - [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
 - [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
-- [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
 - [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
+- [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
 - [Caesarsage/adewaleremo-site](https://github.com/Caesarsage/adewaleremo-site)
 - [Caesarsage/presell-simulation](https://github.com/Caesarsage/presell-simulation) — GBFood Nigeria x GBHub Africa Hackathon for route to market 
