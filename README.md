@@ -19,22 +19,22 @@
 
 ## 👷 Recent Activity
 
+- [kubernetes/website](https://github.com/kubernetes/website) — Kubernetes website and documentation repo: 
 - [kubernetes-sigs/reference-docs](https://github.com/kubernetes-sigs/reference-docs) — Tools to build reference documentation for Kubernetes APIs and CLIs.
+- [kubernetes/test-infra](https://github.com/kubernetes/test-infra) — Test infrastructure for the Kubernetes project.
 - [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) — Repo for SIG release
 - [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
-- [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
 - [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
+- [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
 - [Caesarsage/adewaleremo-site](https://github.com/Caesarsage/adewaleremo-site)
-- [Caesarsage/presell-simulation](https://github.com/Caesarsage/presell-simulation) — GBFood Nigeria x GBHub Africa Hackathon for route to market 
-- [Adewale-foundation/adewale-conference-website](https://github.com/Adewale-foundation/adewale-conference-website) — The official website for the Adewale Students Conference (ASC), Ogun State&#39;s leading student innovation and STEM conference.
 
 ## 🚀 Latest Releases I've Contributed To
 
+- [kubernetes/website](https://github.com/kubernetes/website) — [snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38) (today)
 - [kubernetes/release](https://github.com/kubernetes/release) — [v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1) (1 week ago)
 - [microcks/microcks](https://github.com/microcks/microcks) — [1.16.0](https://github.com/microcks/microcks/releases/tag/1.16.0) (1 month ago)
-- [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — [1.0.3](https://github.com/microcks/microcks-cli/releases/tag/1.0.3) (3 months ago)
 
 ## ✍️ Latest Articles
 
