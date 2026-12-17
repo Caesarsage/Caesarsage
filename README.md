@@ -25,8 +25,8 @@
 - [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) — Repo for SIG release
 - [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
-- [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
 - [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
+- [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
 - [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
 - [Caesarsage/adewaleremo-site](https://github.com/Caesarsage/adewaleremo-site)
 
