@@ -19,9 +19,9 @@
 
 ## 👷 Recent Activity
 
+- [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
 - [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
 - [Caesarsage/microcks-testcontainers-python-demo-flask](https://github.com/Caesarsage/microcks-testcontainers-python-demo-flask)
-- [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
 - [kubernetes-sigs/reference-docs](https://github.com/kubernetes-sigs/reference-docs) — Tools to build reference documentation for Kubernetes APIs and CLIs.
 - [kubernetes/website](https://github.com/kubernetes/website) — Kubernetes website and documentation repo: 
 - [kubernetes/test-infra](https://github.com/kubernetes/test-infra) — Test infrastructure for the Kubernetes project.
