@@ -19,16 +19,16 @@
 
 ## 👷 Recent Activity
 
+- [Caesarsage/linkerd-grpc-method-canary](https://github.com/Caesarsage/linkerd-grpc-method-canary) — Demo: canary one gRPC method with GRPCRoute, Linkerd, and Argo Rollouts
 - [Caesarsage/k8s-docs-guide](https://github.com/Caesarsage/k8s-docs-guide) — Community guide for the Kubernetes Release Team Docs subteam (not official; the Docs role handbook is the source of truth)
-- [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
 - [Caesarsage/microcks-testcontainers-python-demo-flask](https://github.com/Caesarsage/microcks-testcontainers-python-demo-flask)
-- [kubernetes-sigs/reference-docs](https://github.com/kubernetes-sigs/reference-docs) — Tools to build reference documentation for Kubernetes APIs and CLIs.
+- [Caesarsage/destiny-erhabor-site](https://github.com/Caesarsage/destiny-erhabor-site) — Personal site — Astro, deployed on Cloudflare Pages
 - [kubernetes/website](https://github.com/kubernetes/website) — Kubernetes website and documentation repo: 
+- [kubernetes-sigs/reference-docs](https://github.com/kubernetes-sigs/reference-docs) — Tools to build reference documentation for Kubernetes APIs and CLIs.
 - [kubernetes/test-infra](https://github.com/kubernetes/test-infra) — Test infrastructure for the Kubernetes project.
 - [kubernetes/sig-release](https://github.com/kubernetes/sig-release) — Repo for SIG release
-- [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
 - [Caesarsage/v1.38-docs-onboarding](https://github.com/Caesarsage/v1.38-docs-onboarding) — Moved to https://caesarsage.github.io/k8s-docs-guide/
-- [microcks/microcks-cli](https://github.com/microcks/microcks-cli) — Simple CLI for interacting with Microcks test APIs
+- [kubernetes/release](https://github.com/kubernetes/release) — Release infrastructure for Kubernetes and related components
 
 ## 🚀 Latest Releases I've Contributed To
 
