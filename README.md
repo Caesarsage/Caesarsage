@@ -32,8 +32,8 @@
 
 ## 🚀 Latest Releases I've Contributed To
 
-- [kubernetes/website](https://github.com/kubernetes/website) — [snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38) (5 days ago)
-- [kubernetes/release](https://github.com/kubernetes/release) — [v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1) (1 week ago)
+- [kubernetes/website](https://github.com/kubernetes/website) — [snapshot-initial-v1.38](https://github.com/kubernetes/website/releases/tag/snapshot-initial-v1.38) (6 days ago)
+- [kubernetes/release](https://github.com/kubernetes/release) — [v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1) (2 weeks ago)
 - [microcks/microcks](https://github.com/microcks/microcks) — [1.16.0](https://github.com/microcks/microcks/releases/tag/1.16.0) (1 month ago)
 
 ## ✍️ Latest Articles
